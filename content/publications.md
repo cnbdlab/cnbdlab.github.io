@@ -51,11 +51,7 @@ Razavipour SF, Ali OBK, Lee K, Grimault S, Blinder S, Soucy J-P, Benali H, Gauth
 <br><br>
 ## Submitted Abstracts / Proposals 
 
-[<I>Domestic Conference</I>] Elysa Barrera and Kangjoo Lee. EEG Microstate Signatures in First Episode Schizophrenia Spectrum Psychosis. BME Undergraduate Research Day. November 6, 2026. Florida International University. Miami, Florida, USA.
-
-[<I>Domestic Conference</I>] Diego Mora, Akshay Singh, Kangjoo Lee. Comparing Motor Task and Resting State Brain Network Dynamics Using fMRI. BME Undergraduate Research Day. November 6, 2026. Florida International University. Miami, Florida, USA.
-
-[<I>Domestic Conference</I>] Imani Douglas Woram, Akshay Singh, Kangjoo Lee. Functional Connectivity Analysis in Children with ADHD. BME Undergraduate Research Day. November 6, 2026. Florida International University. Miami, Florida, USA.
+N/A
 
 <a href="#top" class="text-blue-600 hover:underline font-semibold">Back to Top</a>
 
@@ -165,7 +161,11 @@ Mahdi Mobarak-Abadi, Arielle Dascal, Kangjoo Lee, Habib Benali, Jean-Marc Lina, 
 <br><br>
 ## Domestic & Local Conference Abstracts (2026-present)
 
+Elysa Barrera and Kangjoo Lee. EEG Microstate Signatures in First Episode Schizophrenia Spectrum Psychosis. BME Undergraduate Research Day. November 6, 2026. Florida International University. Miami, Florida, USA.
 
+Diego Mora, Akshay Singh, Kangjoo Lee. Comparing Motor Task and Resting State Brain Network Dynamics Using fMRI. BME Undergraduate Research Day. November 6, 2026. Florida International University. Miami, Florida, USA.
+
+Imani Douglas Woram, Akshay Singh, Kangjoo Lee. Functional Connectivity Analysis in Children with ADHD. BME Undergraduate Research Day. November 6, 2026. Florida International University. Miami, Florida, USA.
 
 
 <a href="#top" class="text-blue-600 hover:underline font-semibold">Back to Top</a>

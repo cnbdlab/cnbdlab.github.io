@@ -10,7 +10,7 @@ featured_image: "/images/blog/bmeURD2026-1.jpg"
 
 {{< toc >}}
 
-## Three undergraduate researchers from the CNBD Lab presented their research at the 2026 BME Undergraduate Research Day at FIU on November 6, 2026. Congratulations to our students on their excellent work! 
+## Three researchers from the CNBD Lab presented their research at the 2026 BME Undergraduate Research Day at FIU on November 6, 2026. Congratulations to our students on their excellent work! 
 
 [Domestic Conference] Elysa Barrera and Kangjoo Lee. EEG Microstate Signatures in First Episode Schizophrenia Spectrum Psychosis. BME Undergraduate Research Day. November 6, 2026. Florida International University. Miami, Florida, USA.
 

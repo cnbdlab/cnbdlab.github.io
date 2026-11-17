@@ -3,19 +3,40 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/blog/</loc>
-    <lastmod>2026-10-29T21:40:14-04:00</lastmod>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/bme/</loc>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-10-29T21:40:14-04:00</lastmod>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/cnbd/</loc>
-    <lastmod>2026-10-29T21:40:14-04:00</lastmod>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/bme-urd2026/</loc>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/conference/</loc>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/conference/</loc>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/presentation/</loc>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/science/</loc>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teamwork/</loc>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/halloween2026/</loc>
     <lastmod>2026-10-29T21:40:14-04:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/blog/bme-urd2026/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/blog/halloween2026/</loc>
     <lastmod>2026-10-29T21:40:14-04:00</lastmod>
@@ -30,12 +51,6 @@
     <lastmod>2026-10-29T21:40:14-04:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/spookyscience/</loc>
-    <lastmod>2026-10-29T21:40:14-04:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-10-29T21:40:14-04:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/teamwork/</loc>
     <lastmod>2026-10-29T21:40:14-04:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/blog/bowling-may2026/</loc>
@@ -71,9 +86,6 @@
     <loc>http://localhost:1313/jobs/master-students/</loc>
     <lastmod>2026-01-07T10:41:14-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/bme/</loc>
-    <lastmod>2026-06-24T23:23:51-04:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/phd/</loc>
     <lastmod>2026-06-24T23:23:51-04:00</lastmod>
   </url><url>
@@ -95,7 +107,7 @@
     <lastmod>2026-06-26T10:31:28-04:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-10-29T21:40:14-04:00</lastmod>
+    <lastmod>2026-11-07T12:36:26-05:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/careers/</loc>
     <lastmod>2026-06-03T21:39:29-04:00</lastmod>
