@@ -65,7 +65,7 @@ description: "Learn about our team and collaborators across the globe."
         <h2 class="text-3xl font-bold text-center mb-12">PhD Students</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             {{< team-member 
-                name="Akshay Singh"
+                name="Akshay Singh, MS"
                 title="PhD Student"
                 image="/images/company/akshay-singh.png"
             >}}
@@ -104,7 +104,7 @@ description: "Learn about our team and collaborators across the globe."
         <h2 class="text-3xl font-bold text-center mb-12">Master Students</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             {{< team-member 
-                name="Divina Campbell"
+                name="Divina Campbell, BS"
                 title="Master Student"
                 image="/images/company/divina-campbell.png"
             >}}
@@ -121,7 +121,7 @@ description: "Learn about our team and collaborators across the globe."
 	<br>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             {{< team-member 
-                name="Jessica Rompas"
+                name="Jessica Rompas, BS"
                 title="Master Student"
                 image="/images/company/jessica-rompas.jpg"
             >}}
@@ -145,7 +145,7 @@ description: "Learn about our team and collaborators across the globe."
         <h2 class="text-3xl font-bold text-center mb-12">Post-Baccalaureate Researchers</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             {{< team-member 
-                name="Elysa Barrera"
+                name="Elysa Barrera, BS"
                 title="Post-Baccalaureate Intern"
                 image="/images/company/elysa-barrera.jpeg"
             >}}
@@ -192,6 +192,21 @@ description: "Learn about our team and collaborators across the globe."
            	 <strong>Focus Area</strong>: Functional connectivity alterations in children with epilepsy.<br>
            	 <strong>Fun fact</strong>: I did Karate for over 13 years!<br>
 		 <strong>Email</strong>: Slope396@fiu.edu<br>
+		 <strong>Office</strong>: EC 3160<br>
+       		</p>
+		<p class="text-gray-700 text-lg">
+       		</p>
+            {{< team-member 
+                name="Rayan El Messoussi Garti"
+                title="UtGP Trainee"
+                image="/images/company/rayan-el-messoussi.jpeg"
+            >}}
+		<p class="text-gray-700 text-lg">
+           	 <strong>Degree Program</strong>: B.S. in Biomedical Engineering (Senior, expected graduation Summer 2027); aspiring PhD student in Biomedical Engineering (Fall 2027).<br>
+		 <strong>Expected Graduation</strong>: Summer 2027<br>
+           	 <strong>Focus Area</strong>: EEG/fMRI in epilepsy.<br>
+           	 <strong>Fun fact</strong>: I have been playing the violin for over 10 years and speak four languages: English, French, Arabic, and Spanish.<br>
+		 <strong>Email</strong>: relme001@fiu.edu<br>
 		 <strong>Office</strong>: EC 3160<br>
        		</p>
 		<p class="text-gray-700 text-lg">
@@ -256,22 +271,22 @@ description: "Learn about our team and collaborators across the globe."
 <br>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
- <!--           {{< team-member 
-                name="Linda Natalia Bonilla"
+           {{< team-member 
+                name="Daniel Martínez"
                 title="Undergraduate Student"
-                image="/images/company/linda-natalia-bonilla.jpg"
+                image="/images/company/exec-1.svg"
             >}}
 		<p class="text-gray-700 text-lg">
            	 <strong>Degree Program</strong>: BS in Biomedical Engineering<br>
-		 <strong>Expected Graduation</strong>: Summer 2027<br>
-           	 <strong>Focus Area</strong>: EEG analysis in Alzheimer's disease.<br>
-           	 <strong>Fun fact</strong>: Big fan of coffee and gym time.<br>
-		 <strong>Email</strong>: lboni029@fiu.edu<br>
+		 <strong>Expected Graduation</strong>: TBD<br>
+           	 <strong>Focus Area</strong>: Diffusion MRI analysis.<br>
+           	 <strong>Fun fact</strong>: TBD<br>
+		 <strong>Email</strong>: dmart676@fiu.edu<br>
 		 <strong>Office</strong>: EC 3160<br>
        		</p>
 		<p class="text-gray-700 text-lg">
        		</p>
---!>
+
         </div>
     </div>
 {{< /section-container >}}
@@ -410,7 +425,7 @@ description: "Learn about our team and collaborators across the globe."
     <div class="max-w-6xl mx-auto">
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             {{< stat number="2026" label="Founded" >}}
-            {{< stat number="9" label="Team Members" >}}
+            {{< stat number="11" label="Team Members" >}}
             {{< stat number="0" label="Alumni" >}}
             {{< stat number="20+" label="Publications" >}}
         </div>
