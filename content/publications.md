@@ -62,7 +62,7 @@ N/A
 <br><br>
 ## Publications: Peer Reviewed Journal Articles
 
-Oestreich L, Totzek JF, J. Ratnanather JT, Kam J, Borghesani V, Mah L, Olsen RK, Haroon HA, Martiniello N, Lee K. [Accessibility in Academic Conferences: Barriers, Solutions, and a Framework for Inclusive Participation.](https://osf.io/preprints/psyarxiv/hf9b2_v1) Aperture Neuro, 2026. Accepted.
+Oestreich L, Totzek JF, J. Ratnanather JT, Kam J, Borghesani V, Mah L, Olsen RK, Haroon HA, Martiniello N, Lee K. [Accessibility in Academic Conferences: Barriers, Solutions, and a Framework for Inclusive Participation.](https://doi.org/10.52294/001c.173285). Aperture Neuro. 2026;6. doi:10.52294/001c.173285
 
 Rahmati M, Moujaes F, Suljic NP, Ji JL, Berkovitch L, Lee K, Fonteneau C, Schleifer CH, Adkinson BD, Savic A, Santamauro N, Tamayo Z, Diehl C, Kolobaric A, Flynn M, Camarro T, Curtis CE, Repovš G, Fineberg SK, Morgan PT, Preller KH, Krystal JH, Murray JD, Cho YT, Anticevic A. [Ketamine Alters Tuning of Neural and Behavioral Spatial Working Memory Precision.](https://doi.org/10.1016/j.biopsych.2026.09.016) Biol Psychiatry. 2026 Sep 28:S0006-3223(26)01575-1. doi: 10.1016/j.biopsych.2026.09.016. Epub ahead of print. PMID: 42805468.
 
