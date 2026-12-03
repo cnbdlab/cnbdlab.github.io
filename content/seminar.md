@@ -72,3 +72,23 @@ description: "Guest speakers for our seminar series."
 
 
 <br><br><br>
+
+
+<a id="2027" class="scroll-anchor"></a>
+{{< section-container class="white" >}}
+    <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">2027</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {{< team-member 
+                name="Kangjoo Lee, PhD"
+                title="02.05.2027"
+                image="/images/guests/INVITED_TALK_Kangjoo_Lee_02.05.2027.jpg"
+            >}}
+        </div>
+    </div>
+<br><br>
+<a href="#top" class="text-blue-600 hover:underline font-semibold">Back to Top</a>
+{{< /section-container >}}
+
+
+<br><br><br>
