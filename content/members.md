@@ -78,21 +78,6 @@ description: "Learn about our team and collaborators across the globe."
        		</p>
 		<p class="text-gray-700 text-lg">
        		</p>
-<!--            {{< team-member 
-                name="Prabir Kumar Das"
-                title="PhD Student (Fall 2026 start)"
-                image="/images/company/exec-1.svg"
-            >}}
-		<p class="text-gray-700 text-lg">
-           	 <strong>Degree Program</strong>: PhD in Biomedical Engineering<br>
-           	 <strong>Focus Area</strong>: Computational modeling of EEG and fMRI in epilepsy<br>
-           	 <strong>Fun fact</strong>: TBD.<br>
-		 <strong>Email</strong>: pdas004@fiu.edu<br>
-		 <strong>Office</strong>: EC 3160<br>
-       		</p>
-		<p class="text-gray-700 text-lg">
-       		</p>
--->
         </div>
     </div>
 {{< /section-container >}}

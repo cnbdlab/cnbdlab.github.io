@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Publication on CNBD Lab</title>
+    <link>http://localhost:1313/tags/publication/</link>
+    <description>Recent content in Publication on CNBD Lab</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/publication/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>New Publication: Accessibility in Academic Conferences</title>
+      <link>http://localhost:1313/blog/accessibility-paper2026/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/accessibility-paper2026/</guid>
+      <description>&lt;div class=&#34;bg-gray-50 p-6 rounded-lg mb-8&#34;&gt;&#xA;    &lt;h2 class=&#34;text-xl font-semibold mb-4&#34;&gt;Table of Contents&lt;/h2&gt;&#xA;    &lt;nav id=&#34;TableOfContents&#34;&gt;&#xA;  &lt;ul&gt;&#xA;    &lt;li&gt;&lt;a href=&#34;#new-publication-in-aperture-neuro&#34;&gt;New Publication in Aperture Neuro&lt;/a&gt;&lt;/li&gt;&#xA;    &lt;li&gt;&lt;a href=&#34;#about-the-cnbd-lab&#34;&gt;About the CNBD Lab&lt;/a&gt;&#xA;      &lt;ul&gt;&#xA;        &lt;li&gt;&lt;a href=&#34;#lab-location&#34;&gt;Lab Location&lt;/a&gt;&lt;/li&gt;&#xA;      &lt;/ul&gt;&#xA;    &lt;/li&gt;&#xA;  &lt;/ul&gt;&#xA;&lt;/nav&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;h2 id=&#34;new-publication-in-aperture-neuro&#34;&gt;New Publication in Aperture Neuro&lt;/h2&gt;&#xA;&lt;p&gt;A scoping review led by co-first authors Dr. Lena K. L. Oestreich and Dr. Jana F. Totzek, with Dr. Kangjoo Lee as senior author, is now published in &lt;em&gt;Aperture Neuro&lt;/em&gt;. Dr. Oestreich and Dr. Lee are co-corresponding authors. This international collaboration within the OHBM community examines the barriers that disabled scientists and trainees face across the full conference experience, from abstract submission to networking. It also offers practical recommendations and a checklist for organizing more accessible scientific events.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

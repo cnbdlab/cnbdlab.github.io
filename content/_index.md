@@ -28,6 +28,14 @@ testimonials:
     title: "November 6, 2026"
     avatar: "/images/testimonial-1.svg"
     quote: "Three undergraduate researchers from the CNBD Lab, Diego Mora Ramos, Elysa Barrera and Imani Douglas Woram, presented their research at the 2026 BME Undergraduate Research Day at FIU on November 6, 2026. Congratulations to our students on their excellent work!"
+  - name: "Rayan El Messoussi Garti — FIU UtGP Scholar"
+    title: "December 10, 2026"
+    avatar: "/images/testimonial-1.svg"
+    quote: "Rayan has been accepted into the prestigious FIU Undergraduate to Graduate Program (UtGP) and will join the CNBD Lab. Through the program, Rayan will conduct one semester of funded undergraduate research, followed by four years of support upon admission to the Ph.D. program. Congratulations!"
+  - name: "New Publication in Aperture Neuro"
+    title: "December 14, 2026"
+    avatar: "/images/testimonial-1.svg"
+    quote: "Our scoping review, \"Accessibility in academic conferences: A scoping review of barriers, solutions, and practical recommendations for inclusive participation,\" is now published in Aperture Neuro. The work was led by co-first authors Dr. Lena K. L. Oestreich and Dr. Jana F. Totzek, with Dr. Lee as senior and co-corresponding author, in collaboration with the OHBM community."
 ---
 
 {{< hero 
