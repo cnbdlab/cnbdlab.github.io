@@ -51,7 +51,9 @@ Razavipour SF, Ali OBK, Lee K, Grimault S, Blinder S, Soucy J-P, Benali H, Gauth
 <br><br>
 ## Submitted Abstracts / Proposals 
 
-N/A
+Elysa Barrera and Kangjoo Lee. EEG Microstate Signatures in First Episode Schizophrenia Spectrum Psychosis. Organization for Human Brain Mapping (OHBM), 2027. Submitted.
+
+Akshay Singh and Kangjoo Lee. Modeling Frame-Wise Brain Co-Activation Dynamics Using Probabilistic Boolean Networks. Organization for Human Brain Mapping (OHBM), 2027. Submitted.
 
 <a href="#top" class="text-blue-600 hover:underline font-semibold">Back to Top</a>
 
